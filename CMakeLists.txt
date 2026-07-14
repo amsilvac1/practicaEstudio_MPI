@@ -39,4 +39,6 @@ add_executable(procesamientoImagen_n8 procesamientoImagen_n8.cpp)
 target_include_directories(procesamientoImagen_n8 PRIVATE ${MPI_INCLUDE})
 target_link_libraries(procesamientoImagen_n8 PRIVATE fmt::fmt ${MPI_LIB}/impi.lib)
 
-
+add_executable(matrices_comunicacion_colectiva matrices_comunicacion_colectiva.cpp)
+target_include_directories(matrices_comunicacion_colectiva PRIVATE ${MPI_INCLUDE})
+target_link_libraries(matrices_comunicacion_colectiva PRIVATE fmt::fmt ${MPI_LIB}/impi.lib)
